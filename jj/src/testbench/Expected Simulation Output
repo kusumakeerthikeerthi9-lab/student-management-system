@@ -1,0 +1,16 @@
+Initial Balance : 1000
+
+Correct PIN Entered
+Authenticated = 1
+
+Deposit = 500
+Balance = 1500
+
+Withdraw = 300
+Balance = 1200
+
+Withdraw = 2000
+Insufficient Funds
+
+Wrong PIN
+Authentication Failed

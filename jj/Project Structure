@@ -1,0 +1,14 @@
+ATM-Simulation/
+│
+├── README.md
+├── LICENSE
+├── src/
+│   └── atm_simulation.v
+├── testbench/
+│   └── atm_simulation_tb.v
+├── simulation/
+│   ├── atm_simulation.vcd
+│   ├── simulation_output.txt
+│   └── waveform.png
+└── images/
+    └── block_diagram.png
